@@ -1,2 +1,13 @@
-data/
-*.DS_Store
+# Ignore raw data
+data/*
+!data/.gitkeep
+
+# Allow results
+!results/*.csv
+!results/*.png
+!results/*.parquet
+
+# Ignore cache/env
+__pycache__/
+.venv/
+.env
